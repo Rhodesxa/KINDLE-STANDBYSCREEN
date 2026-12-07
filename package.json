@@ -1,0 +1,12 @@
+{
+  "name": "kindle-display-board",
+  "version": "3.0.0",
+  "description": "Modular E-Ink Kindle dashboard with Spotify, custom backgrounds, and hidden top-menu Alarm/Timer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
